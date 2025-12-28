@@ -1,0 +1,2255 @@
+<!DOCTYPE html>
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="viewport" content="target-densitydpi=device-dpi, width=device-width"><!--<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">--><meta name="author" content="Netex"><meta name="dcterms.created" content="25-05-2017 13:01:15"><!--[if IE]><meta http-equiv="X-UA-Compatible" content="IE=Edge"><![endif]--><link data-move-head="true" rel="stylesheet" href="commoncontents/kidsBox/js/libs/mediaelement/mediaelementplayer.min.css"><link data-move-head="true" rel="stylesheet" href="commoncontents/kidsBox/css/kidsBox_min.css"><link data-move-head="true" rel="stylesheet" href="commoncontents/kidsBox/js/netex/htmlActivity/css/testLC_kidsBox_min.css"><link data-move-head="true" rel="stylesheet" href="commoncontents/kidsBox/css/translate.css"><title>Presentation plus</title><link rel="stylesheet" href="commoncontents/ntxtmp/css/libs/jquery-ui.min.css"><link rel="stylesheet" href="commoncontents/ntxtmp/css/libs/normalize.css"><link rel="stylesheet" href="commoncontents/ntxtmp/css/libs/animate.min.css"><link rel="stylesheet" href="commoncontents/ntxtmp/js/netex/plugins/video/netexVideoSkin.css"><link rel="stylesheet" href="commoncontents/ntxtmp/js/netex/plugins/audio/netexAudioSkin.css"><link rel="stylesheet" href="commoncontents/ntxtmp/css/netex/ntxtmp_min.css"><meta name="learningmaker-version" content="4.19.1.9"></head><body data-course-id="CODE-69379-cCmaJw" class="learner-package">
+
+            
+
+
+<div id="page-wrap" class="portrait">
+    <noscript id="gaTrackingConfig" data-ga-tracking-id="UA-8600104-1" data-ga-tracking-product-name="presentationplus" data-ga-tracking-course-name="kidsboxAE" data-ga-tracking-level-name="level4" data-ga-tracking-unit-name=""></noscript>
+
+<div id="main-menu-wrap">
+    <ul class="main-menu enabled" id="main-menu"><li class="main-menu-item home active">  
+            <a href="../index.html" title="Home" class="sprite"></a>
+        </li>
+        <li class="main-menu-item pupil-book active">
+            <span class="sprite" title="Student's Book"></span>
+            <ul class="navigator pupil-book-navigator"></ul></li>
+        <li class="main-menu-item activity-book">
+           <span class="sprite" title="Workbook"></span>
+            <ul class="navigator activity-book-navigator"></ul></li>
+        <li class="main-menu-item media">
+            <span class="sprite" title="Media Library"></span>
+            <ul class="sub-menu" id="sub-menu-media"><li class="sub-menu-item video-popup">    
+                    <span class="sprite" title="Videos"></span>
+                </li>
+                <li class="sub-menu-item audio-popup">   
+                    <span class="sprite" title="Extra Audio"></span>
+                </li>
+                <li class="sub-menu-item flashcard-popup">    
+                    <span class="sprite" title="Flashcards"></span>
+                </li>
+            </ul></li>
+        <li class="main-menu-item resource-popup">
+            <span class="sprite" title="Resources"></span>
+        </li>
+        <li class="main-menu-item link-popup active">
+            <span class="sprite" title="Links"></span>
+        </li>
+        <li class="main-menu-item bookmark active">
+            <span class="sprite" title="Bookmarks"></span>
+            <ul class="sub-menu" id="sub-menu-bookmark"><li class="sub-menu-item return active">   
+                    <span class="sprite" title="Return"></span>
+                </li>
+                <li class="sub-menu-item add active">  
+                    <span class="sprite" title="Add bookmark"></span>
+                </li>
+                <li class="sub-menu-item list-popup active">   
+                    <span class="sprite" title="Bookmark list"></span>
+                </li>
+            </ul></li>
+        <li class="main-menu-item note active">
+            <span class="sprite" title="Notes"></span>
+            <ul class="sub-menu" id="sub-menu-note"><li class="sub-menu-item add-note active">      
+                    <span class="sprite" title="Add Note"></span>
+                </li>
+                <li class="sub-menu-item add-attachment active">    
+                    <span class="sprite" title="Add Attachment"></span>
+                </li>
+            </ul></li>
+        <li class="main-menu-item mask active">
+            <span class="sprite" title="Mask"></span>
+        </li>
+        <li class="main-menu-item notepad active">
+            <span class="sprite" title="Notepad"></span>
+        </li>
+    </ul><div id="title-bar">
+        Review Units 5-6                <span class="sprite zoom zoom-in" title="Zoom In"></span>
+        <div id="answer-key-nav">
+            <ul></ul></div>
+    </div>
+    
+</div>
+    
+
+ 
+    <noscript data-type="popup" data-id="video-popup"> 
+
+        <div class="popup video-popup">
+            <span class="sprite close-popup"></span>
+            <h2 class="popup-title">Video</h2>
+
+            <div id="video-player-wrap">
+                <div id="video-player-placeholder"></div>
+                <div id="transcript-buttons" class="video hidden">
+                    <button id="toggle-transcript">Show transcript</button>
+                    <button id="transcript-highlight" class="sprite hidden"></button>
+                </div>
+            </div>
+            <div id="video-gallery-wrap">
+                <ul id="video-gallery"></ul></div>
+            <div id="transcript-wrap" class="hidden"></div>
+        </div>
+    </noscript> 
+
+    
+ 
+    <noscript data-type="popup" data-id="audio-popup"> 
+        <div class="popup audio-popup">
+                <span class="sprite close-popup"></span>
+            <h2 class="popup-title">Audio</h2>
+                <ul id="audio-gallery"><div class="audio-gallery-row">
+                                                                                                                                                                    </div>
+                </ul><div id="audio-player-wrap"></div>
+                <div id="transcript-buttons" class="audio hidden">
+                    <button id="toggle-transcript">Show transcript</button>
+                    <button id="transcript-highlight" class="sprite hidden"></button>
+                </div>
+                <div id="transcript-wrap" class="hidden"></div>
+        </div>
+    </noscript> 
+    
+
+    
+                                  
+    <noscript data-type="popup" data-id="flashcard-popup"> 
+<div class="popup flashcard-popup">
+        <span class="sprite close-popup"></span>
+    <h2 class="popup-title">Flashcards</h2>
+    
+    <div class="carousel">
+        <span class="sprite nav nav-prev enabled" id="prev-flashcard"></span>
+        <div class="carousel-content-wrap">
+            <ul class="carousel-content"></ul></div>
+        <span class="sprite nav nav-next enabled" id="next-flashcard"></span>
+    </div>
+</div>
+ 
+    </noscript> 
+  
+    
+    <noscript data-type="popup" data-id="link-popup"> 
+<div class="popup link-popup">
+        <span class="sprite close-popup"></span>
+    <h2 class="popup-title">Links</h2>
+    <ul id="list-link"><li class="link">
+                <a target="_blank" href="http://www.cambridgelms.org/primary/p/splash">
+            Cambridge LMS (online homework)        </a>
+    </li>
+
+    <li class="link">
+                <a target="_blank" href="http://www.cambridge.org/gb/cambridgeenglish/catalog/primary/kids-box-american-english-2nd-edition">
+            Kid’s Box website        </a>
+    </li>
+
+    <li class="link">
+                <a target="_blank" href="mailto:lms.support@cambridge.org">
+            Customer support        </a>
+    </li>
+    </ul><div class="buttons-wrap">
+        <button id="add-link-button" class="button">Add link</button>
+    </div>
+</div>
+ 
+    </noscript> 
+
+    <noscript data-type="dialog" id="new-link-dialog-template"> 
+        <div id="new-link-dialog">
+            Link name <br><input type="text" id="link-name" value=""><br>
+            Link address <br><input type="text" value="" id="link-address" placeholder="www."><br><div class="buttons-wrap">
+                <button id="new-link-button-accept" class="button">Accept</button>
+                <button id="new-link-button-cancel" class="button">Cancel</button>
+            </div>
+        </div>
+    </noscript>
+        
+
+     
+    <noscript data-type="popup" data-id="resource-popup"> 
+<div class="popup resource-popup">
+        <span class="sprite close-popup"></span>
+    <h2 class="popup-title">Resources</h2>
+    <ul><li class="resource">
+                <a target="_blank" href="resources/pdf/pp_help_guide.pdf">
+            Help Guide 
+        </a>
+    </li>
+
+
+
+    </ul></div>
+ 
+    </noscript> 
+
+<noscript data-type="popup" data-id="pupil-popup"> 
+    <div class="popup pupil-popup ">
+        <h2 class="popup-title">Student's Book</h2>
+        <div class="carousel">
+            <span class="sprite  nav nav-prev enabled" id="prev-book-page"></span>
+            <div class="carousel-content-wrap">
+                <ul class="carousel-content"><li class="page-thumb" data-book="pupil" data-page-id="6052536b12375c04c1418f29169740c0">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/kb_dcp_ae_04_pb_p062_th.jpg"><div class="page-number">
+                                Page 62                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="pupil" data-page-id="0aceb4f9fbc002afa6d7f85607de21b4">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/kb_dcp_ae_04_pb_p063_th.jpg"><div class="page-number">
+                                Page 63                            </div>
+                        </li>
+                                    </ul></div>
+            <span class="sprite  nav nav-next enabled" id="next-book-page"></span>
+        </div>
+    </div>
+</noscript>
+<noscript data-type="popup" data-id="activity-popup"> 
+    <div class="popup activity-popup">
+        <h2 class="popup-title">Workbook</h2>
+        <div class="carousel">
+            <span class="sprite  nav nav-prev enabled" id="prev-book-page"></span>
+            <div class="carousel-content-wrap">
+                <ul class="carousel-content"><li class="page-thumb" data-book="activity" data-page-id="b74866808baffc310768b2bd44958f90">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/kb_dcp_ae_04_ab_p062_th.jpg"><div class="page-number">
+                                Page 62                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="activity" data-page-id="7b51fc136b992ba285e54154a7384a58">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/kb_dcp_ae_04_ab_p063_th.jpg"><div class="page-number">
+                                Page 63                            </div>
+                        </li>
+                                    </ul></div>
+            <span class="sprite  nav nav-next enabled" id="next-book-page"></span>
+        </div>
+    </div>
+</noscript>
+<noscript data-type="popup" data-id="bookmark-list-popup"> 
+    <div class="popup bookmark-list-popup">
+        <span class="sprite close-popup"></span>
+        <h2 class="popup-title">Bookmarks</h2>
+        <div id="bookmark-list">
+
+        </div>
+    </div>
+</noscript>
+
+
+    <div id="popupView" class="ntx-popup"></div>
+    <div id="pageView" class="content" touch-action="none" data-trans-out-forward="fadeOut" data-trans-out-rewind="fadeOut" data-trans-in="fadeIn"></div>
+    
+ <noscript data-page-title="u6_st_p062" data-page-number="62" data-type="content" data-book="pupil" data-page-id="6052536b12375c04c1418f29169740c0">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/kb_dcp_ae_04_pb_p062.jpg"><canvas id="page-canvas-6052536b12375c04c1418f29169740c0" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="u6_st_p063" data-page-number="63" data-type="content" data-book="pupil" data-page-id="0aceb4f9fbc002afa6d7f85607de21b4">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+        
+
+<div class="resources-tab left" style="top : 60px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+<div class="sprite activity-resource" rel-activity="activity_694f307d45a9614375800f8915818b4c" title="Activity">
+	</div></div>
+
+<div class="resources-tab left" style="top : 580px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+<div class="sprite activity-resource" rel-activity="activity_a49bdd4d0a65d76137936e8d3e0287e7" title="Activity">
+	</div></div>        
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/kb_dcp_ae_04_pb_p063.jpg"><canvas id="page-canvas-0aceb4f9fbc002afa6d7f85607de21b4" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="u6_wb_p062" data-page-number="62" data-type="content" data-book="activity" data-page-id="b74866808baffc310768b2bd44958f90">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+        
+
+<div class="resources-tab left" style="top : 140px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+<div class="sprite activity-resource" rel-activity="activity_87db79b496a70a8af66073017bed0283" title="Activity">
+	</div></div>
+
+<div class="resources-tab left" style="top : 550px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+<div class="sprite activity-resource" rel-activity="activity_6d632037c2f65c15957a3dda84130864" title="Activity">
+	</div></div>
+
+<div class="resources-tab left" style="top : 660px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+<div class="sprite activity-resource" rel-activity="activity_ad3b8b88b6874168b4a8b343bb551392" title="Activity">
+	</div></div>        
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/kb_dcp_ae_04_ab_p062.jpg"><canvas id="page-canvas-b74866808baffc310768b2bd44958f90" class="page-canvas" width="630" height="1607.0857142857"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="u6_wb_p063" data-page-number="63" data-type="content" data-book="activity" data-page-id="7b51fc136b992ba285e54154a7384a58">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+        
+
+<div class="resources-tab left" style="top : 50px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+<div class="sprite activity-resource" rel-activity="activity_d65ae538f881cebf8837937fa74889b3" title="Activity">
+	</div></div>
+
+<div class="resources-tab left" style="top : 440px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+<div class="sprite activity-resource" rel-activity="activity_633303e90b20377fa868be9770bc1173" title="Activity">
+	</div>
+<div class="sprite activity-resource" rel-activity="activity_088efcd7e358054ed64b0381aaa9fef3" title="Activity">
+	</div></div>        
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/kb_dcp_ae_04_ab_p063.jpg"><canvas id="page-canvas-7b51fc136b992ba285e54154a7384a58" class="page-canvas" width="630" height="1607.0857142857"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+    <div id="notepad-container" touch-action="none">
+        <canvas id="notepad-canvas-1" class="notepad-canvas"></canvas><canvas id="notepad-canvas-2" class="notepad-canvas"></canvas><canvas id="notepad-canvas-3" class="notepad-canvas"></canvas><span class="sprite close-popup"></span>
+        <div id="notepad-breadcrumb">
+            <span class="current-page">1</span> of 3
+        </div>
+        <span class="sprite nav-button active" id="notepad-nav-prev"></span>
+        <span class="sprite nav-button active" id="notepad-nav-next"></span>
+    </div>
+    <div id="draw-toolbar" class="dragable expanded active">
+        <div class="sprite toggle"></div>
+        <div class="draw-toolbar-content">
+            <div class="sprite drag"></div>
+            <div id="draw-tools-wrap">
+                <div class="sprite draw-tool pointer" data-tool="pointer" title=""></div>
+                <div class="sprite draw-tool pencil" data-tool="pencil" title="Pen">
+                    <div class="submenu pencil">
+                        <div class="submenu-item pencil-stroke small" data-size="6"></div>
+                        <div class="submenu-item pencil-stroke default" data-size="12"></div>
+                        <div class="submenu-item pencil-stroke big" data-size="40"></div>
+                    </div>
+                </div>
+                <div class="sprite draw-tool marker" data-tool="marker" title="Highlighter">
+                    <div class="submenu marker">
+                        <div class="submenu-item marker-stroke small" data-size="6"></div>
+                        <div class="submenu-item marker-stroke default" data-size="12"></div>
+                        <div class="submenu-item marker-stroke big" data-size="40"></div>
+                    </div>
+                </div>
+                <div class="sprite draw-tool rubber" data-tool="rubber" title="Eraser">
+                    <div class="submenu rubber">
+                        <div class="sprite submenu-item clear-all"></div>
+                        <div class="sprite submenu-item clear-line"></div>
+                    </div>
+                </div>
+                <div class="sprite draw-tool palette" data-tool="palette" title="Colour">
+                    <div class="submenu palette">
+                        <div class="submenu-item color" data-color="#fff" style="background-color:#fff"></div>
+                        <div class="submenu-item color" data-color="#000" style="background-color:#000"></div>
+                        <div class="submenu-item color" data-color="#ec6f34" style="background-color:#ec6f34"></div>
+                        <div class="submenu-item color" data-color="#EC1E24" style="background-color:#EC1E24"></div>
+                        <div class="submenu-item color" data-color="#FCF204" style="background-color:#FCF204"></div>
+                        <div class="submenu-item color" data-color="#3CB64C" style="background-color:#3CB64C"></div>
+                        <div class="submenu-item color" data-color="#04AEEC" style="background-color:#04AEEC"></div>
+                        <div class="submenu-item color" data-color="#242264" style="background-color:#242264"></div>
+                        <div class="submenu-item color" data-color="#951D87" style="background-color:#951D87"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="item-container">
+        <span class="sprite close-item-container"></span>
+        <div id="item-container-placeholder"></div>
+    </div>
+
+    <div id="activity-overlay" class="hidden">
+        <div id="activity-placeholder"></div>
+        <span class="sprite close-activity"></span>
+    </div>
+
+    <div id="audio-resource-player" class="hidden">
+        <div class="header">
+            <span class="sprite drag"></span>
+            <span class="sprite close"></span>
+        </div>
+        <div class="body">
+            <div id="audio-player-wrap"></div>
+            <div id="transcript-buttons" class="audio">
+                <button id="toggle-transcript">Show transcript</button>
+                <button id="transcript-highlight" class="sprite hidden"></button>
+            </div>
+            <div id="transcript-wrap" class="hidden"></div>
+        </div>
+    </div>
+
+    <div id="answer-key-widget" class="hidden">
+        <div class="header">
+            <span class="sprite key"></span>
+            <span class="sprite close"></span>
+            <span class="sprite toggle"></span>
+        </div>
+        <div class="body">
+        </div>
+        <div class="footer">
+            <button id="show-all-keys" class="button button-small active">Show all</button>
+            <button id="next-key" class="button button-small active">Next Item</button>
+            <button id="prev-key" class="button button-small active">Last Item</button>
+        </div>
+    </div>
+
+    <input type="file" class="hidden" id="attachment-upload"></div>
+<div id="dialog-overlay" class="hidden">
+    <div id="dialog-placeholder"></div>
+</div>
+
+
+
+<noscript data-type="dialog" id="delete-note-dialog-template">
+    <div id="delete-note-dialog">
+        Are you sure that you want to delete this note? <br><div class="buttons-wrap">
+            <button id="delete-note-button-accept" class="button">Yes</button>
+            <button id="delete-note-button-cancel" class="button">No</button>
+        </div>
+    </div>
+</noscript>
+
+<noscript data-type="dialog" id="delete-attachment-dialog-template">
+    <div id="delete-attachment-dialog">
+        Are you sure that you want to delete this attachment? <br><div class="buttons-wrap">
+            <button id="delete-attachment-button-accept" class="button">Yes</button>
+            <button id="delete-attachment-button-cancel" class="button">No</button>
+        </div>
+    </div>
+</noscript>
+
+<noscript data-type="dialog" id="attachment-file-size-exceded-dialog-template">
+    <div id="delete-note-dialog">
+        Max file size exceded (1.5Mb)<br><div class="buttons-wrap">
+            <button id="generic-button-accept" class="button">Ok</button>
+        </div>
+    </div>
+</noscript>
+
+<noscript data-type="dialog" id="attachment-file-size-exceded-dialog-template">
+    <div id="delete-note-dialog">
+        Unexpected error saving your file. Filoe too large?<br><div class="buttons-wrap">
+            <button id="generic-button-accept" class="button">Ok</button>
+        </div>
+    </div>
+</noscript>
+
+<noscript data-type="dialog" id="attachment-database-error-dialog-template">
+    <div id="delete-note-dialog">
+        Error accessing local database. Please try again<br><div id="custom-html-placeholder"></div>
+        <div class="buttons-wrap">
+            <button id="generic-button-accept" class="button">Ok</button>
+        </div>
+    </div>
+</noscript>
+
+<noscript data-type="dialog" id="attachment-not-supported-dialog-template">
+    <div id="delete-note-dialog">
+        Attachment functionality is not supported on this device.<br><div id="custom-html-placeholder"></div>
+        <div class="buttons-wrap">
+            <button id="generic-button-accept" class="button">Ok</button>
+        </div>
+    </div>
+</noscript>
+
+<noscript id="audio-player-template">
+    <div class="media presentationPlus ">
+        <div class="media-body">
+                        <div class="netex-audio-player" data-audio-swf-url="./netexAudio.swf" data-audio-player-id="audio_">
+                <div class="netex-audio-container">
+                    <audio preload="none"><source src="" type="audio/mpeg"></source></audio></div>
+                <div class="netex-audio-controls-container">
+                    <div class="netex-audio-controls">
+                        <div class="netex-audio-controls-item netex-audio-button-play-pause-restart netex-audio-button-play"></div>
+                        <div class="netex-audio-time-container">
+                            <span class="netex-audio-time-current">00:00</span>
+                            <div class="netex-audio-progress-bar-container">
+                                <div class="netex-audio-progress-bar">
+                                    <div class="netex-audio-progress-bar-inner"></div>
+                                </div>
+                            </div>
+                            <span class="netex-audio-time-duration">00:00</span>
+                        </div>
+                        <div class="netex-audio-volume-control">
+                                <div class="netex-audio-volume-slider netex-audio-volume-draggable">
+                                    <div class="netex-audio-volume-slider-foreground"></div>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</noscript>
+
+
+
+<noscript data-type="activity" data-id="activity_694f307d45a9614375800f8915818b4c">
+<div>
+
+
+
+
+
+          <div class="container" style="height:960px; width:740px; position:relative; margin:0 auto;">
+            <div id="test_8dc5ae06-4afa-4118-a0ef-f62d8320d0fe" class="testLC_KidsBox testLCComponent" style="height:960px;">
+                <div id="6c6f532216436230b646d5e8bc53c3be_2xypEh" class="itemTestLC_KidsBox itemTestLCComponent " style="height: 960px; width: 740px; top: 0px; left: 0px;" data-activity-type="T5-MultipleChoiceDropDown" data-type="T5-MultipleChoiceDropDown">
+                    <div class="marcoKidsBox " style="height: 917px;"></div>
+                    <div class="copyrightKidsBox "></div>
+                    <div class="tapaActivity" style="height: 785px;"></div>
+                    <div class="enviarComponent"><p>Save</p></div>
+                    <div class="disableActivity" style="height: 735px;"></div>
+                    <div class="solutionComponent"><p>
+
+
+
+See answers                    </p></div>
+
+                    	 	<div class="nextAnswer active"><p>See next answer</p></div>
+						  	<div class="allAnswers active"><p>See all answers</p></div>
+                    <div class="reiniciaComponent desactive"></div>
+                    <div class="comprobarComponent" intentos="2"><p>
+Check                    </p></div>
+                      <div class="nuevoIntentoComponent"><p>
+Try again                    </p></div>
+
+                        <div class="enunciado_KidsBox enunciadoComponent" style="height:31px; width:495.8px; top:20px; left:30px; position:absolute;">
+                                                           <p>
+<b>Read and choose.</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:29px; top:590px; left:702px; position:absolute;" seleccionable="false">
+                                    <p>
+.                                    </p>
+                        </div>
+
+                        <div class="feedback_KidsBox feedbackComponent act_positivo" style="display:none;position:absolute;">
+                                    <p>Well done!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_medio" style="display:none;position:absolute;">
+                                    <p>Try again!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_negativo" style="display:none; position:absolute;">
+                                    <p>Check the correct answers.</p>
+                                    <div class="closeButton"></div>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:147px; top:440px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>1</b>     Alex and                                                                                            </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:135px; top:490px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>2</b>     They ate                                                                                            </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:146px; top:540px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>3</b>     Jill is Alex's                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:182px; top:590px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>4</b>     They bought Jill                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:20px; top:540px; left:355px; position:absolute;" seleccionable="false">
+                                    <p>
+.                                    </p>
+                        </div>
+
+                                                <div class="combo" style="height:30px; width:120px; top:440px; left:152px; position:absolute;">
+                       <select id="HrWF7E" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="0" style="height:30px; width:120px; border:1px solid #888;" data-sequence="44252"><option rel="default" id="optionCheck_HrWF7E-1">...</option><option id="optionCheck_HrWF7E_0"><text id="dWBDJ">his</text></option><option id="optionCheck_HrWF7E_1"><text id="HUHjG">her</text></option><option id="optionCheck_HrWF7E_2"><text id="W2ikn">its</text></option></select><div class="elementOn" style="left:82px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:120px; top:489px; left:153px; position:absolute;">
+                       <select id="HqLPio" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="0" style="height:30px; width:120px; border:1px solid #888;" data-sequence="49153"><option rel="default" id="optionCheck_HqLPio-1">...</option><option id="optionCheck_HqLPio_0"><text id="x2cyO">a</text></option><option id="optionCheck_HqLPio_1"><text id="7yxpc">an</text></option></select><div class="elementOn" style="left:82px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:170px; top:539px; left:176px; position:absolute;">
+                       <select id="KCipRw" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="1" style="height:30px; width:170px; border:1px solid #888;" data-sequence="54176"><option rel="default" id="optionCheck_KCipRw-1">...</option><option id="optionCheck_KCipRw_0"><text id="3NHil">mother</text></option><option id="optionCheck_KCipRw_1"><text id="XdXmD">sister</text></option><option id="optionCheck_KCipRw_2"><text id="JG6iT">friend</text></option></select><div class="elementOn" style="left:132px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:140px; top:589px; left:218px; position:absolute;">
+                       <select id="NJXfOd" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="0" style="height:30px; width:140px; border:1px solid #888;" data-sequence="59218"><option rel="default" id="optionCheck_NJXfOd-1">...</option><option id="optionCheck_NJXfOd_0"><text id="lditG">a</text></option><option id="optionCheck_NJXfOd_1"><text id="Bdl5l">the</text></option></select><div class="elementOn" style="left:102px;"></div>
+                      </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:32px; top:740px; left:696px; position:absolute;" seleccionable="false">
+                                    <p>
+.                                    </p>
+                        </div>
+
+                        <div class="elementoExterno_v2 elementoExtComponent" style="height:350px; width:677px; top:71px; left:34px; position:absolute;">
+
+                                <img src="resources/activities/kb2_pb4_u6_rev_ex2.jpg" nombre="imagen_LtTgUM;" style="height:350px; width:677px;"></div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:199px; top:640px; left:29px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>5 </b>    On Friday it was                                                                             </p>
+                        </div>
+
+                                                <div class="combo" style="height:30px; width:142px; top:440px; left:283px; position:absolute;">
+                       <select id="vDblNN" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="1" style="height:30px; width:142px; border:1px solid #888;" data-sequence="44383"><option rel="default" id="optionCheck_vDblNN-1">...</option><option id="optionCheck_vDblNN_0"><text id="MLLEH">sister</text></option><option id="optionCheck_vDblNN_1"><text id="gugIH">mother</text></option><option id="optionCheck_vDblNN_2"><text id="U2txH">father</text></option></select><div class="elementOn" style="left:104px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:142px; top:489px; left:285px; position:absolute;">
+                       <select id="3MKPvX" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="2" style="height:30px; width:142px; border:1px solid #888;" data-sequence="49285"><option rel="default" id="optionCheck_3MKPvX-1">...</option><option id="optionCheck_3MKPvX_0"><text id="XSLsr">sandwich</text></option><option id="optionCheck_3MKPvX_1"><text id="hLqyM">ice cream</text></option><option id="optionCheck_3MKPvX_2"><text id="WgBXv">burger</text></option></select><div class="elementOn" style="left:104px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:172px; top:590px; left:521px; position:absolute;">
+                       <select id="o66LqV" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="2" style="height:30px; width:172px; border:1px solid #888;" data-sequence="59621"><option rel="default" id="optionCheck_o66LqV-1">...</option><option id="optionCheck_o66LqV_0"><text id="DqTQU">teddy</text></option><option id="optionCheck_o66LqV_1"><text id="GU5SK">doll</text></option><option id="optionCheck_o66LqV_2"><text id="YXRdB">bike</text></option></select><div class="elementOn" style="left:134px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:140px; top:589px; left:369px; position:absolute;">
+                       <select id="WsY8hb" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="2" style="height:30px; width:140px; border:1px solid #888;" data-sequence="59369"><option rel="default" id="optionCheck_WsY8hb-1">...</option><option id="optionCheck_WsY8hb_0"><text id="LIEWl">big</text></option><option id="optionCheck_WsY8hb_1"><text id="533wt">old</text></option><option id="optionCheck_WsY8hb_2"><text id="tPJYQ">new</text></option></select><div class="elementOn" style="left:102px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:192px; top:639px; left:215px; position:absolute;">
+                       <select id="Ykl7gK" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="1" style="height:30px; width:192px; border:1px solid #888;" data-sequence="64215"><option rel="default" id="optionCheck_Ykl7gK-1">...</option><option id="optionCheck_Ykl7gK_0"><text id="eJCIe">Alex's</text></option><option id="optionCheck_Ykl7gK_1"><text id="iu8HW">Jill's</text></option><option id="optionCheck_Ykl7gK_2"><text id="Rh8FD">Grandma's</text></option></select><div class="elementOn" style="left:154px;"></div>
+                      </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:188px; top:690px; left:29px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>6 </b>    Jill's bike was                                                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:190px; top:740px; left:29px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>7 </b>    They went home                                    </p>
+                        </div>
+
+                                                <div class="combo" style="height:30px; width:192px; top:689px; left:194px; position:absolute;">
+                       <select id="4vsfd5" class="combo_KidsBox comboComponent" direcciondespliegue="arriba" correcto="2" style="height:30px; width:192px; border:1px solid #888;" data-sequence="69194"><option rel="default" id="optionCheck_4vsfd5-1">...</option><option id="optionCheck_4vsfd5_0"><text id="McBVu">yellow</text></option><option id="optionCheck_4vsfd5_1"><text id="buvof">green</text></option><option id="optionCheck_4vsfd5_2"><text id="GDyGG">red</text></option></select><div class="elementOn" style="left:154px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:130px; top:739px; left:221px; position:absolute;">
+                       <select id="L3hq2P" class="combo_KidsBox comboComponent" direcciondespliegue="arriba" correcto="1" style="height:30px; width:130px; border:1px solid #888;" data-sequence="74221"><option rel="default" id="optionCheck_L3hq2P-1">...</option><option id="optionCheck_L3hq2P_0"><text id="YOROO">in</text></option><option id="optionCheck_L3hq2P_1"><text id="ks6wG">on</text></option></select><div class="elementOn" style="left:92px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:140px; top:739px; left:363px; position:absolute;">
+                       <select id="SBryYm" class="combo_KidsBox comboComponent" direcciondespliegue="arriba" correcto="1" style="height:30px; width:140px; border:1px solid #888;" data-sequence="74363"><option rel="default" id="optionCheck_SBryYm-1">...</option><option id="optionCheck_SBryYm_0"><text id="hhuWs">an</text></option><option id="optionCheck_SBryYm_1"><text id="n8vIg">the</text></option></select><div class="elementOn" style="left:102px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:172px; top:739px; left:515px; position:absolute;">
+                       <select id="Feib4F" class="combo_KidsBox comboComponent" direcciondespliegue="arriba" correcto="1" style="height:30px; width:172px; border:1px solid #888;" data-sequence="74515"><option rel="default" id="optionCheck_Feib4F-1">...</option><option id="optionCheck_Feib4F_0"><text id="OXI5O">car</text></option><option id="optionCheck_Feib4F_1"><text id="lHbMX">bus</text></option><option id="optionCheck_Feib4F_2"><text id="KV8JJ">train</text></option></select><div class="elementOn" style="left:134px;"></div>
+                      </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:118px; top:640px; left:419px; position:absolute;" seleccionable="false">
+                                    <p>
+birthday.                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:97px; top:490px; left:439px; position:absolute;" seleccionable="false">
+                                    <p>
+in a café.                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:291px; top:440px; left:438px; position:absolute;" seleccionable="false">
+                                    <p>
+went shopping last Wednesday.                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:56px; top:690px; left:396px; position:absolute;" seleccionable="false">
+                                    <p>
+.                                    </p>
+                        </div>
+
+
+                </div>
+            </div>
+        </div>
+ 
+</div>
+
+
+<script>if( typeof funcionalityActivity == 'function'){funcionalityActivity()};if( typeof isSimon == 'function'){ Simon.Main.init();}</script></noscript>
+
+<noscript data-type="activity" data-id="activity_a49bdd4d0a65d76137936e8d3e0287e7">
+<div>
+
+
+
+
+
+          <div class="container" style="height:840px; width:740px; position:relative; margin:0 auto;">
+            <div id="test_f92d1d07-0882-4fc4-8fe0-788e3f54d3ed" class="testLC_KidsBox testLCComponent" style="height:840px;">
+                <div id="e5f6c34e9d3a817babc75d783d68163d_wjowXx" class="itemTestLC_KidsBox itemTestLCComponent " style="height: 840px; width: 740px; top: 0px; left: 0px;" data-activity-type="T5-MultipleChoiceDropDown" data-type="T5-MultipleChoiceDropDown">
+                    <div class="marcoKidsBox " style="height: 797px;"></div>
+                    <div class="copyrightKidsBox "></div>
+                    <div class="tapaActivity" style="height: 665px;"></div>
+                    <div class="enviarComponent"><p>Save</p></div>
+                    <div class="disableActivity" style="height: 615px;"></div>
+                    <div class="solutionComponent"><p>
+
+
+
+See answers                    </p></div>
+
+                    	 	<div class="nextAnswer active"><p>See next answer</p></div>
+						  	<div class="allAnswers active"><p>See all answers</p></div>
+                    <div class="reiniciaComponent desactive"></div>
+                    <div class="comprobarComponent" intentos="2"><p>
+Check                    </p></div>
+                      <div class="nuevoIntentoComponent"><p>
+Try again                    </p></div>
+
+                        <div class="enunciado_KidsBox enunciadoComponent" style="height:31px; width:495.8px; top:20px; left:30px; position:absolute;">
+                                                           <p>
+<b>Read and choose.</b>                                    </p>
+                        </div>
+
+                        <div class="feedback_KidsBox feedbackComponent act_positivo" style="display:none;position:absolute;">
+                                    <p>Well done!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_medio" style="display:none;position:absolute;">
+                                    <p>Try again!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_negativo" style="display:none; position:absolute;">
+                                    <p>Check the correct answers.</p>
+                                    <div class="closeButton"></div>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:695px; top:190px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>1</b>     How did Shackleton and his men lose their ship?                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:679px; top:270px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>2</b>     Who is more famous for his work, Cousteau or Shackleton?                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:529px; top:350px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>3</b>     Where did Nick Motors have dinner?                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:600px; top:430px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>4</b>     What do you hold in your hand when you use a computer?                                    </p>
+                        </div>
+
+                                                <div class="combo" style="height:30px; width:400px; top:219px; left:68px; position:absolute;">
+                       <select id="GD13Vx" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="0" style="height:30px; width:400px; border:1px solid #888;" data-sequence="22068"><option rel="default" id="optionCheck_GD13Vx-1">...</option><option id="optionCheck_GD13Vx_0"><text id="OIKqL">It went down under the ice and water.</text></option><option id="optionCheck_GD13Vx_1"><text id="7GBEU">It hit a rock. </text></option><option id="optionCheck_GD13Vx_2"><text id="C81Hs">It sank in a storm.</text></option></select><div class="elementOn" style="left:362px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:400px; top:379px; left:68px; position:absolute;">
+                       <select id="lhGuOb" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="1" style="height:30px; width:400px; border:1px solid #888;" data-sequence="38068"><option rel="default" id="optionCheck_lhGuOb-1">...</option><option id="optionCheck_lhGuOb_0"><text id="idBid">On a boat.</text></option><option id="optionCheck_lhGuOb_1"><text id="FRIFy">The Lakeside Restaurant.</text></option><option id="optionCheck_lhGuOb_2"><text id="iL6GK">In a café.</text></option></select><div class="elementOn" style="left:362px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:400px; top:459px; left:68px; position:absolute;">
+                       <select id="C52M38" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="1" style="height:30px; width:400px; border:1px solid #888;" data-sequence="46068"><option rel="default" id="optionCheck_C52M38-1">...</option><option id="optionCheck_C52M38_0"><text id="2RuFJ">A whale. </text></option><option id="optionCheck_C52M38_1"><text id="nqlUC">A mouse.</text></option><option id="optionCheck_C52M38_2"><text id="M7T4V">A fish.</text></option></select><div class="elementOn" style="left:362px;"></div>
+                      </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:543px; top:510px; left:29px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>5 </b>    Which computer did Grandma and Grandpa buy?                                    </p>
+                        </div>
+
+                                                <div class="combo" style="height:30px; width:400px; top:299px; left:68px; position:absolute;">
+                       <select id="rRxkKL" class="combo_KidsBox comboComponent" direcciondespliegue="debajo" correcto="0" style="height:30px; width:400px; border:1px solid #888;" data-sequence="30068"><option rel="default" id="optionCheck_rRxkKL-1">...</option><option id="optionCheck_rRxkKL_0"><text id="HW6Lm">Cousteau.</text></option><option id="optionCheck_rRxkKL_1"><text id="vcDUN">Shackleton.</text></option></select><div class="elementOn" style="left:362px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:400px; top:619px; left:68px; position:absolute;">
+                       <select id="4NwUlT" class="combo_KidsBox comboComponent" direcciondespliegue="arriba" correcto="1" style="height:30px; width:400px; border:1px solid #888;" data-sequence="62068"><option rel="default" id="optionCheck_4NwUlT-1">...</option><option id="optionCheck_4NwUlT_0"><text id="6pKXP">A rap song. </text></option><option id="optionCheck_4NwUlT_1"><text id="PkoJF">An email.</text></option><option id="optionCheck_4NwUlT_2"><text id="eVYVH">A letter.</text></option></select><div class="elementOn" style="left:362px;"></div>
+                      </div>
+
+                                                <div class="combo" style="height:30px; width:400px; top:540px; left:68px; position:absolute;">
+                       <select id="smkVKQ" class="combo_KidsBox comboComponent" direcciondespliegue="arriba" correcto="2" style="height:30px; width:400px; border:1px solid #888;" data-sequence="54168"><option rel="default" id="optionCheck_smkVKQ-1">...</option><option id="optionCheck_smkVKQ_0"><text id="vobg4">A 67BXB.</text></option><option id="optionCheck_smkVKQ_1"><text id="o2yJC">A ZTB3.</text></option><option id="optionCheck_smkVKQ_2"><text id="yyptf">A KBX4.</text></option></select><div class="elementOn" style="left:362px;"></div>
+                      </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:31px; width:484px; top:590px; left:29px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>6 </b>    What did Nick Motors write?                                    </p>
+                        </div>
+
+                        <div class="elementoExterno_v2 elementoExtComponent" style="height:102px; width:208px; top:54px; left:22px; position:absolute;">
+
+                                <img src="resources/activities/kb2_pb4_u6_rev_ex3.jpg" nombre="imagen_JyICHL;" style="height:102px; width:208px;"></div>
+
+
+                </div>
+            </div>
+        </div>
+ 
+</div>
+
+
+<script>if( typeof funcionalityActivity == 'function'){funcionalityActivity()};if( typeof isSimon == 'function'){ Simon.Main.init();}</script></noscript>
+
+<noscript data-type="activity" data-id="activity_87db79b496a70a8af66073017bed0283">
+<div>
+
+
+
+
+
+          <div class="container" style="height:1070px; width:740px; position:relative; margin:0 auto;">
+            <div id="test_d4b5c26b-3355-4593-8c97-b780170c1f53" class="testLC_KidsBox testLCComponent" style="height:1070px;">
+                <div id="8af67474b747c032b4ca13ff3824e7db_fnLuHW" class="itemTestLC_KidsBox itemTestLCComponent " style="height: 1070px; width: 740px; top: 0px; left: 0px;" data-activity-type="T4-MultipleChoiceImageText" data-type="T4-MultipleChoiceImageText">
+                    <div class="marcoKidsBox " style="height: 1027px;"></div>
+                    <div class="copyrightKidsBox "></div>
+                    <div class="tapaActivity" style="height: 895px;"></div>
+                    <div class="enviarComponent"><p>Save</p></div>
+                    <div class="disableActivity" style="height: 845px;"></div>
+                    <div class="solutionComponent"><p>
+
+
+
+See answers                    </p></div>
+
+                    	 	<div class="nextAnswer active"><p>See next answer</p></div>
+						  	<div class="allAnswers active"><p>See all answers</p></div>
+                    <div class="reiniciaComponent desactive"></div>
+                    <div class="comprobarComponent" intentos="2"><p>
+Check                    </p></div>
+                      <div class="nuevoIntentoComponent"><p>
+Try again                    </p></div>
+
+                        <div class="enunciado_KidsBox enunciadoComponent" style="height:46px; width:494.8px; top:20px; left:30px; position:absolute;">
+                                                           <p>
+<b>Look and choose.</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:113px; top:850px; left:260px; position:absolute;" seleccionable="false">
+                                    <p>
+moustache                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:113px; top:800px; left:600px; position:absolute;" seleccionable="false">
+                                    <p>
+toothbrush                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:77px; top:800px; left:430px; position:absolute;" seleccionable="false">
+                                    <p>
+picnic                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:94px; top:850px; left:430px; position:absolute;" seleccionable="false">
+                                    <p>
+leaves                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:76px; top:850px; left:90px; position:absolute;" seleccionable="false">
+                                    <p>
+parrot                                    </p>
+                        </div>
+
+                        <div class="feedback_KidsBox feedbackComponent act_positivo" style="display:none;position:absolute;">
+                                    <p>Well done!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_medio" style="display:none;position:absolute;">
+                                    <p>Try again!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_negativo" style="display:none; position:absolute;">
+                                    <p>Check the correct answers.</p>
+                                    <div class="closeButton"></div>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:98px; top:750px; left:600px; position:absolute;" seleccionable="false">
+                                    <p>
+rabbit                                    </p>
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:540px; left:560px; position:absolute;" correcto="false" selecmultiple="true" relgroup="1" data-sequence="54560">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:109px; top:750px; left:430px; position:absolute;" seleccionable="false">
+                                    <p>
+sun                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:80px; top:750px; left:260px; position:absolute;" seleccionable="false">
+                                    <p>
+dog                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:126px; top:551px; left:600px; position:absolute;" seleccionable="false">
+                                    <p>
+cage                                    </p>
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:740px; left:390px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="74390">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:740px; left:220px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="74220">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:740px; left:50px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="74050">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:690px; left:220px; position:absolute;" correcto="false" selecmultiple="true" relgroup="1" data-sequence="69220">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:690px; left:390px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="69390">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:84px; top:750px; left:90px; position:absolute;" seleccionable="false">
+                                    <p>
+CD                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:137px; top:700px; left:260px; position:absolute;" seleccionable="false">
+                                    <p>
+road                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:130px; top:550px; left:430px; position:absolute;" seleccionable="false">
+                                    <p>
+river                                    </p>
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:690px; left:50px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="69050">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:590px; left:220px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="59220">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:540px; left:390px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="54390">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:123px; top:700px; left:90px; position:absolute;" seleccionable="false">
+                                    <p>
+comic book                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:108px; top:600px; left:260px; position:absolute;" seleccionable="false">
+                                    <p>
+cup                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:121px; top:700px; left:430px; position:absolute;" seleccionable="false">
+                                    <p>
+bottle                                    </p>
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:540px; left:50px; position:absolute;" correcto="false" selecmultiple="true" relgroup="1" data-sequence="54050">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:540px; left:220px; position:absolute;" correcto="false" selecmultiple="true" relgroup="1" data-sequence="54220">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:590px; left:50px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="59050">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:590px; left:390px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="59390">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:26px; width:61px; top:550px; left:90px; position:absolute;" seleccionable="false">
+                                    <p>
+moon                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:29px; width:79px; top:550px; left:260px; position:absolute;" seleccionable="false">
+                                    <p>
+orange                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:27px; width:96px; top:600px; left:90px; position:absolute;" seleccionable="false">
+                                    <p>
+plant                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:26px; width:92px; top:600px; left:430px; position:absolute;" seleccionable="false">
+                                    <p>
+sweater                                    </p>
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:640px; left:50px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="64050">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:640px; left:220px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="64220">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:640px; left:390px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="64390">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:650px; left:90px; position:absolute;" seleccionable="false">
+                                    <p>
+beard                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:650px; left:260px; position:absolute;" seleccionable="false">
+                                    <p>
+blanket                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:650px; left:430px; position:absolute;" seleccionable="false">
+                                    <p>
+glass                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:98px; top:700px; left:600px; position:absolute;" seleccionable="false">
+                                    <p>
+grown-up                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:98px; top:650px; left:600px; position:absolute;" seleccionable="false">
+                                    <p>
+uncle                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:98px; top:600px; left:600px; position:absolute;" seleccionable="false">
+                                    <p>
+banana                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:98px; top:800px; left:90px; position:absolute;" seleccionable="false">
+                                    <p>
+email                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:98px; top:800px; left:260px; position:absolute;" seleccionable="false">
+                                    <p>
+rock                                    </p>
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:840px; left:50px; position:absolute;" correcto="false" selecmultiple="true" relgroup="1" data-sequence="84050">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:840px; left:220px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="84220">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:790px; left:220px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="79220">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:840px; left:390px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="84390">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:790px; left:390px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="79390">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:790px; left:560px; position:absolute;" correcto="false" selecmultiple="true" relgroup="1" data-sequence="79560">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:740px; left:560px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="74560">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:690px; left:560px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="69560">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:640px; left:560px; position:absolute;" correcto="false" selecmultiple="true" relgroup="1" data-sequence="64560">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:590px; left:560px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="59560">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:790px; left:50px; position:absolute;" correcto="false" selecmultiple="true" relgroup="1" data-sequence="79050">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:26px; width:269px; top:60px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+What can you see?                                    </p>
+                        </div>
+
+                        <div class="elementoExterno_v2 elementoExtComponent" style="height:407px; width:697px; top:107px; left:17px; position:absolute;">
+
+                                <img src="resources/activities/kb2_ab4_u6_rev_ex1b.jpg" nombre="imagen_egvwsj;" style="height:407px; width:697px;"></div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:840px; left:560px; position:absolute;" correcto="true" selecmultiple="true" relgroup="1" data-sequence="84560">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:113px; top:850px; left:600px; position:absolute;" seleccionable="false">
+                                    <p>
+snail                                    </p>
+                        </div>
+
+
+                </div>
+            </div>
+        </div>
+ 
+</div>
+
+
+<script>if( typeof funcionalityActivity == 'function'){funcionalityActivity()};if( typeof isSimon == 'function'){ Simon.Main.init();}</script></noscript>
+
+<noscript data-type="activity" data-id="activity_6d632037c2f65c15957a3dda84130864">
+<div>
+
+
+
+
+
+          <div class="container" style="height:900px; width:740px; position:relative; margin:0 auto;">
+            <div id="test_b104561e-6bab-49a9-9d53-78867da769e1" class="testLC_KidsBox testLCComponent" style="height:900px;">
+                <div id="e5f6c34e9d3a817babc75d783d68163d_veM1yS" class="itemTestLC_KidsBox itemTestLCComponent " style="height: 900px; width: 740px; top: 0px; left: 0px;" data-activity-type="T6-TextEntryGapfill" data-type="T6-TextEntryGapfill">
+                    <div class="marcoKidsBox " style="height: 857px;"></div>
+                    <div class="copyrightKidsBox "></div>
+                    <div class="tapaActivity" style="height: 725px;"></div>
+                    <div class="enviarComponent"><p>Save</p></div>
+                    <div class="disableActivity" style="height: 675px;"></div>
+                    <div class="solutionComponent"><p>
+
+
+
+See answers                    </p></div>
+
+                    	 	<div class="nextAnswer active"><p>See next answer</p></div>
+						  	<div class="allAnswers active"><p>See all answers</p></div>
+                    <div class="reiniciaComponent desactive"></div>
+                    <div class="comprobarComponent" intentos="2"><p>
+Check                    </p></div>
+                      <div class="nuevoIntentoComponent"><p>
+Try again                    </p></div>
+
+                        <div class="enunciado_KidsBox enunciadoComponent" style="height:46px; width:494.8px; top:20px; left:30px; position:absolute;">
+                                                           <p>
+<b>Look and write.</b>                                    </p>
+                        </div>
+
+                        <div class="feedback_KidsBox feedbackComponent act_positivo" style="display:none;position:absolute;">
+                                    <p>Well done!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_medio" style="display:none;position:absolute;">
+                                    <p>Try again!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_negativo" style="display:none; position:absolute;">
+                                    <p>Check the correct answers.</p>
+                                    <div class="closeButton"></div>
+                        </div>
+
+                    <div class="textoEditable" style="height:22px; width:200px; top:560px; left:65px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:200px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="moon|||MOON" id="Ixq6he" data-sequence="56065" maxlength="10"><div class="elementOn" style="left:92px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:200px; top:560px; left:400px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:200px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="orange|||ORANGE" id="BLhMOI" data-sequence="56400" maxlength="10"><div class="elementOn" style="left:92px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:200px; top:600px; left:65px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:200px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="cage|||CAGE" id="sp7gNp" data-sequence="60065" maxlength="10"><div class="elementOn" style="left:92px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:200px; top:600px; left:400px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:200px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="road|||ROAD" id="1kS6RK" data-sequence="60400" maxlength="10"><div class="elementOn" style="left:92px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:200px; top:640px; left:65px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:200px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="parrot|||PARROT" id="igsF7B" data-sequence="64065" maxlength="10"><div class="elementOn" style="left:92px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:200px; top:640px; left:400px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:200px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="toothbrush|||TOOTHBRUSH" id="yDxNgj" data-sequence="64400" maxlength="10"><div class="elementOn" style="left:92px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:200px; top:680px; left:65px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:200px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="email|||EMAIL" id="lYnvGV" data-sequence="68065" maxlength="10"><div class="elementOn" style="left:92px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:200px; top:680px; left:400px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:200px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="uncle|||UNCLE" id="doUHsS" data-sequence="68400" maxlength="10"><div class="elementOn" style="left:92px;"></div>
+                      </div>
+
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:27px; width:27px; top:560px; left:40px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>1</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:27px; width:27px; top:600px; left:40px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>3</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:27px; width:27px; top:640px; left:40px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>5</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:27px; width:27px; top:600px; left:375px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>4</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:27px; width:27px; top:640px; left:375px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>6</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:27px; width:27px; top:560px; left:375px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>2</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:27px; width:27px; top:680px; left:375px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>8</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:27px; width:27px; top:680px; left:40px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>7</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:27px; width:280px; top:55px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+What can't you see?                                    </p>
+                        </div>
+
+                        <div class="elementoExterno_v2 elementoExtComponent" style="height:458px; width:703px; top:87px; left:23px; position:absolute;">
+
+                                <img src="resources/activities/kb2_ab4_u6_rev_ex2c.jpg" nombre="imagen_PFsR26;" style="height:458px; width:703px;"></div>
+
+
+                </div>
+            </div>
+        </div>
+ 
+</div>
+
+
+<script>if( typeof funcionalityActivity == 'function'){funcionalityActivity()};if( typeof isSimon == 'function'){ Simon.Main.init();}</script></noscript>
+
+<noscript data-type="activity" data-id="activity_ad3b8b88b6874168b4a8b343bb551392">
+<div>
+
+
+
+
+
+          <div class="container" style="height:550px; width:740px; position:relative; margin:0 auto;">
+            <div id="test_f8ab0473-0830-4d7c-93a9-c57a511a364d" class="testLC_KidsBox testLCComponent" style="height:550px;">
+                <div id="e5f6c34e9d3a817babc75d783d68163d_gPqEYk" class="itemTestLC_KidsBox itemTestLCComponent " style="height: 550px; width: 740px; top: 0px; left: 0px;" data-activity-type="T6-TextEntryGapfill" data-type="T6-TextEntryGapfill">
+                    <div class="marcoKidsBox " style="height: 507px;"></div>
+                    <div class="copyrightKidsBox "></div>
+                    <div class="tapaActivity" style="height: 375px;"></div>
+                    <div class="enviarComponent"><p>Save</p></div>
+                    <div class="disableActivity" style="height: 325px;"></div>
+                    <div class="solutionComponent"><p>
+
+
+
+See answers                    </p></div>
+
+                    	 	<div class="nextAnswer active"><p>See next answer</p></div>
+						  	<div class="allAnswers active"><p>See all answers</p></div>
+                    <div class="reiniciaComponent desactive"></div>
+                    <div class="comprobarComponent" intentos="2"><p>
+Check                    </p></div>
+                      <div class="nuevoIntentoComponent"><p>
+Try again                    </p></div>
+
+                        <div class="enunciado_KidsBox enunciadoComponent" style="height:46px; width:494.8px; top:20px; left:30px; position:absolute;">
+                                                           <p>
+<b>Look and put in order.</b>                                    </p>
+                        </div>
+
+                        <div class="elementoExterno_v2 elementoExtComponent" style="height:148px; width:402px; top:98px; left:140px; position:absolute;">
+
+                                <img src="resources/activities/kb2_ab4_u6_rev_ex3c.jpg" nombre="imagen_xYeGbv;" style="height:148px; width:402px;"></div>
+
+                        <div class="feedback_KidsBox feedbackComponent act_positivo" style="display:none;position:absolute;">
+                                    <p>Well done!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_medio" style="display:none;position:absolute;">
+                                    <p>Try again!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_negativo" style="display:none; position:absolute;">
+                                    <p>Check the correct answers.</p>
+                                    <div class="closeButton"></div>
+                        </div>
+
+                    <div class="textoEditable" style="height:22px; width:20px; top:200px; left:186px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:20px; resize:none;" seleccionable="" difmayusc="false" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="c" id="EE26Tn" data-sequence="20186" maxlength="1"><div class="elementOn" style="left:2px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:20px; top:200px; left:227px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:20px; resize:none;" seleccionable="" difmayusc="false" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="o" id="podjYC" data-sequence="20227" maxlength="1"><div class="elementOn" style="left:2px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:25px; top:200px; left:265px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:25px; resize:none;" seleccionable="" difmayusc="false" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="m" id="E4bm3d" data-sequence="20265" maxlength="1"><div class="elementOn" style="left:4.5px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:20px; top:200px; left:306px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:20px; resize:none;" seleccionable="" difmayusc="false" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="p" id="Qjm2Y6" data-sequence="20306" maxlength="1"><div class="elementOn" style="left:2px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:20px; top:200px; left:347px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:20px; resize:none;" seleccionable="" difmayusc="false" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="u" id="6deGEG" data-sequence="20347" maxlength="1"><div class="elementOn" style="left:2px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:20px; top:200px; left:390px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:20px; resize:none;" seleccionable="" difmayusc="false" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="t" id="3cXfk8" data-sequence="20390" maxlength="1"><div class="elementOn" style="left:2px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:20px; top:200px; left:428px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:20px; resize:none;" seleccionable="" difmayusc="false" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="e" id="Sr46cs" data-sequence="20428" maxlength="1"><div class="elementOn" style="left:2px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:20px; top:200px; left:470px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:20px; resize:none;" seleccionable="" difmayusc="false" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="r" id="khs3YW" data-sequence="20470" maxlength="1"><div class="elementOn" style="left:2px;"></div>
+                      </div>
+
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:32px; width:614px; top:55px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+Find the word. Use the first letters from Activity 2.                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:32px; width:329px; top:122px; left:185px; position:absolute;" seleccionable="false">
+                                    <p>
+u      c       t       e      m      r      o      p                                    </p>
+                        </div>
+
+
+                </div>
+            </div>
+        </div>
+ 
+</div>
+
+
+<script>if( typeof funcionalityActivity == 'function'){funcionalityActivity()};if( typeof isSimon == 'function'){ Simon.Main.init();}</script></noscript>
+
+<noscript data-type="activity" data-id="activity_d65ae538f881cebf8837937fa74889b3">
+<div>
+
+
+
+
+
+          <div class="container" style="height:970px; width:740px; position:relative; margin:0 auto;">
+            <div id="test_03c8e29a-6cf3-4230-8f50-5efeb014fcac" class="testLC_KidsBox testLCComponent" style="height:970px;">
+                <div id="e5f6c34e9d3a817babc75d783d68163d_uV3FQv" class="itemTestLC_KidsBox itemTestLCComponent " style="height: 970px; width: 740px; top: 0px; left: 0px;" data-activity-type="T4-MultipleChoiceImageText" data-type="T4-MultipleChoiceImageText">
+                    <div class="marcoKidsBox " style="height: 927px;"></div>
+                    <div class="copyrightKidsBox "></div>
+                    <div class="tapaActivity" style="height: 795px;"></div>
+                    <div class="enviarComponent"><p>Save</p></div>
+                    <div class="disableActivity" style="height: 745px;"></div>
+                    <div class="solutionComponent"><p>
+
+
+
+See answers                    </p></div>
+
+                    	 	<div class="nextAnswer active"><p>See next answer</p></div>
+						  	<div class="allAnswers active"><p>See all answers</p></div>
+                    <div class="reiniciaComponent desactive"></div>
+                    <div class="comprobarComponent" intentos="2"><p>
+Check                    </p></div>
+                      <div class="nuevoIntentoComponent"><p>
+Try again                    </p></div>
+
+                        <div class="enunciado_KidsBox enunciadoComponent" style="height:46px; width:629.8px; top:20px; left:30px; position:absolute;">
+                                                           <p>
+<b>Read and choose the one that doesn't belong.</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:41px; top:150px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>2</b>                                        </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:27px; top:90px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>1</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:36px; top:210px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>3</b>                                        </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:39px; top:270px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>4</b>                                        </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:32px; top:330px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>5</b>                                       </p>
+                        </div>
+
+                        <div class="feedback_KidsBox feedbackComponent act_positivo" style="display:none;position:absolute;">
+                                    <p>Well done!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_medio" style="display:none;position:absolute;">
+                                    <p>Try again!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_negativo" style="display:none; position:absolute;">
+                                    <p>Check the correct answers.</p>
+                                    <div class="closeButton"></div>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:98px; top:90px; left:110px; position:absolute;" seleccionable="false">
+                                    <p>
+bought                                    </p>
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:80px; left:70px; position:absolute;" correcto="false" selecmultiple="false" relgroup="1" data-sequence="8070">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:109px; top:90px; left:450px; position:absolute;" seleccionable="false">
+                                    <p>
+brought                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:108px; top:90px; left:280px; position:absolute;" seleccionable="false">
+                                    <p>
+thought                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:126px; top:90px; left:620px; position:absolute;" seleccionable="false">
+                                    <p>
+sailed                                    </p>
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:80px; left:410px; position:absolute;" correcto="false" selecmultiple="false" relgroup="1" data-sequence="8410">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:80px; left:240px; position:absolute;" correcto="false" selecmultiple="false" relgroup="1" data-sequence="8240">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:80px; left:580px; position:absolute;" correcto="true" selecmultiple="false" relgroup="1" data-sequence="8580">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:140px; left:70px; position:absolute;" correcto="true" selecmultiple="false" relgroup="2" data-sequence="14070">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:140px; left:240px; position:absolute;" correcto="false" selecmultiple="false" relgroup="2" data-sequence="14240">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:140px; left:410px; position:absolute;" correcto="false" selecmultiple="false" relgroup="2" data-sequence="14410">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:140px; left:580px; position:absolute;" correcto="false" selecmultiple="false" relgroup="2" data-sequence="14580">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:84px; top:150px; left:110px; position:absolute;" seleccionable="false">
+                                    <p>
+ticket                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:137px; top:150px; left:280px; position:absolute;" seleccionable="false">
+                                    <p>
+button                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:73px; top:150px; left:450px; position:absolute;" seleccionable="false">
+                                    <p>
+mouse                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:73px; top:150px; left:620px; position:absolute;" seleccionable="false">
+                                    <p>
+screen                                    </p>
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:200px; left:70px; position:absolute;" correcto="true" selecmultiple="false" relgroup="3" data-sequence="20070">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:200px; left:240px; position:absolute;" correcto="false" selecmultiple="false" relgroup="3" data-sequence="20240">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:200px; left:410px; position:absolute;" correcto="false" selecmultiple="false" relgroup="3" data-sequence="20410">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:200px; left:580px; position:absolute;" correcto="false" selecmultiple="false" relgroup="3" data-sequence="20580">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:210px; left:110px; position:absolute;" seleccionable="false">
+                                    <p>
+plant                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:108px; top:210px; left:280px; position:absolute;" seleccionable="false">
+                                    <p>
+DVD                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:121px; top:210px; left:450px; position:absolute;" seleccionable="false">
+                                    <p>
+MP3                                    </p>
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:260px; left:70px; position:absolute;" correcto="false" selecmultiple="false" relgroup="4" data-sequence="26070">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:260px; left:240px; position:absolute;" correcto="false" selecmultiple="false" relgroup="4" data-sequence="26240">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:260px; left:410px; position:absolute;" correcto="true" selecmultiple="false" relgroup="4" data-sequence="26410">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:260px; left:580px; position:absolute;" correcto="false" selecmultiple="false" relgroup="4" data-sequence="26580">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:320px; left:70px; position:absolute;" correcto="true" selecmultiple="false" relgroup="5" data-sequence="32070">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:320px; left:240px; position:absolute;" correcto="false" selecmultiple="false" relgroup="5" data-sequence="32240">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:320px; left:410px; position:absolute;" correcto="false" selecmultiple="false" relgroup="5" data-sequence="32410">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:320px; left:580px; position:absolute;" correcto="false" selecmultiple="false" relgroup="5" data-sequence="32580">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:26px; width:120px; top:270px; left:110px; position:absolute;" seleccionable="false">
+                                    <p>
+better                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:29px; width:146px; top:270px; left:450px; position:absolute;" seleccionable="false">
+                                    <p>
+quickly                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:27px; width:120px; top:330px; left:110px; position:absolute;" seleccionable="false">
+                                    <p>
+bounced                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:26px; width:87px; top:330px; left:450px; position:absolute;" seleccionable="false">
+                                    <p>
+behind                                    </p>
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:380px; left:70px; position:absolute;" correcto="false" selecmultiple="false" relgroup="6" data-sequence="38070">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:380px; left:240px; position:absolute;" correcto="true" selecmultiple="false" relgroup="6" data-sequence="38240">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:380px; left:410px; position:absolute;" correcto="false" selecmultiple="false" relgroup="6" data-sequence="38410">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:380px; left:580px; position:absolute;" correcto="false" selecmultiple="false" relgroup="6" data-sequence="38580">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:390px; left:110px; position:absolute;" seleccionable="false">
+                                    <p>
+sharks                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:390px; left:280px; position:absolute;" seleccionable="false">
+                                    <p>
+bears                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:390px; left:450px; position:absolute;" seleccionable="false">
+                                    <p>
+whales                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:32px; top:390px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>6</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:32px; top:450px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>7 </b>                                     </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:32px; top:510px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>8 </b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:32px; top:570px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>9 </b>                                     </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:32px; top:630px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>10</b>                                      </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:32px; top:690px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>11</b>                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:32px; top:750px; left:30px; position:absolute;" seleccionable="false">
+                                    <p>
+<b>12 </b>                                    </p>
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:440px; left:70px; position:absolute;" correcto="false" selecmultiple="false" relgroup="7" data-sequence="44070">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:500px; left:70px; position:absolute;" correcto="false" selecmultiple="false" relgroup="8" data-sequence="50070">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:560px; left:70px; position:absolute;" correcto="false" selecmultiple="false" relgroup="9" data-sequence="56070">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:620px; left:70px; position:absolute;" correcto="false" selecmultiple="false" relgroup="10" data-sequence="62070">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:680px; left:70px; position:absolute;" correcto="true" selecmultiple="false" relgroup="11" data-sequence="68070">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:740px; left:70px; position:absolute;" correcto="false" selecmultiple="false" relgroup="12" data-sequence="74070">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:440px; left:240px; position:absolute;" correcto="true" selecmultiple="false" relgroup="7" data-sequence="44240">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:500px; left:240px; position:absolute;" correcto="false" selecmultiple="false" relgroup="8" data-sequence="50240">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:560px; left:240px; position:absolute;" correcto="true" selecmultiple="false" relgroup="9" data-sequence="56240">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:620px; left:240px; position:absolute;" correcto="false" selecmultiple="false" relgroup="10" data-sequence="62240">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:680px; left:240px; position:absolute;" correcto="false" selecmultiple="false" relgroup="11" data-sequence="68240">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:740px; left:240px; position:absolute;" correcto="false" selecmultiple="false" relgroup="12" data-sequence="74240">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:440px; left:410px; position:absolute;" correcto="false" selecmultiple="false" relgroup="7" data-sequence="44410">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:500px; left:410px; position:absolute;" correcto="true" selecmultiple="false" relgroup="8" data-sequence="50410">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:560px; left:410px; position:absolute;" correcto="false" selecmultiple="false" relgroup="9" data-sequence="56410">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:620px; left:410px; position:absolute;" correcto="false" selecmultiple="false" relgroup="10" data-sequence="62410">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:680px; left:410px; position:absolute;" correcto="false" selecmultiple="false" relgroup="11" data-sequence="68410">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:740px; left:410px; position:absolute;" correcto="false" selecmultiple="false" relgroup="12" data-sequence="74410">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:440px; left:580px; position:absolute;" correcto="false" selecmultiple="false" relgroup="7" data-sequence="44580">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:500px; left:580px; position:absolute;" correcto="false" selecmultiple="false" relgroup="8" data-sequence="50580">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:560px; left:580px; position:absolute;" correcto="false" selecmultiple="false" relgroup="9" data-sequence="56580">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:620px; left:580px; position:absolute;" correcto="true" selecmultiple="false" relgroup="10" data-sequence="62580">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:680px; left:580px; position:absolute;" correcto="false" selecmultiple="false" relgroup="11" data-sequence="68580">
+                        </div>
+
+                       <div class="rdSeleccionUnica_rb_KidsBox simboloRBSeleccionUnicaComponent" style="height:36px; width:36px; top:740px; left:580px; position:absolute;" correcto="true" selecmultiple="false" relgroup="12" data-sequence="74580">
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:450px; left:110px; position:absolute;" seleccionable="false">
+                                    <p>
+river                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:510px; left:110px; position:absolute;" seleccionable="false">
+                                    <p>
+drank                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:570px; left:110px; position:absolute;" seleccionable="false">
+                                    <p>
+Wednesday                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:630px; left:110px; position:absolute;" seleccionable="false">
+                                    <p>
+was                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:690px; left:110px; position:absolute;" seleccionable="false">
+                                    <p>
+weather                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:750px; left:110px; position:absolute;" seleccionable="false">
+                                    <p>
+came                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:108px; top:270px; left:280px; position:absolute;" seleccionable="false">
+                                    <p>
+dirtier                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:108px; top:330px; left:280px; position:absolute;" seleccionable="false">
+                                    <p>
+between                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:108px; top:450px; left:280px; position:absolute;" seleccionable="false">
+                                    <p>
+cave                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:108px; top:510px; left:280px; position:absolute;" seleccionable="false">
+                                    <p>
+swam                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:108px; top:570px; left:280px; position:absolute;" seleccionable="false">
+                                    <p>
+evening                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:108px; top:630px; left:280px; position:absolute;" seleccionable="false">
+                                    <p>
+were                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:108px; top:750px; left:280px; position:absolute;" seleccionable="false">
+                                    <p>
+made                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:108px; top:690px; left:280px; position:absolute;" seleccionable="false">
+                                    <p>
+hotter                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:450px; left:450px; position:absolute;" seleccionable="false">
+                                    <p>
+ocean                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:510px; left:450px; position:absolute;" seleccionable="false">
+                                    <p>
+liked                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:570px; left:450px; position:absolute;" seleccionable="false">
+                                    <p>
+Sunday                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:630px; left:450px; position:absolute;" seleccionable="false">
+                                    <p>
+went                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:690px; left:450px; position:absolute;" seleccionable="false">
+                                    <p>
+colder                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:136px; top:750px; left:450px; position:absolute;" seleccionable="false">
+                                    <p>
+found                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:73px; top:210px; left:620px; position:absolute;" seleccionable="false">
+                                    <p>
+app                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:73px; top:270px; left:620px; position:absolute;" seleccionable="false">
+                                    <p>
+funnier                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:73px; top:330px; left:620px; position:absolute;" seleccionable="false">
+                                    <p>
+above                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:93px; top:390px; left:620px; position:absolute;" seleccionable="false">
+                                    <p>
+dolphins                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:73px; top:450px; left:620px; position:absolute;" seleccionable="false">
+                                    <p>
+lake                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:73px; top:510px; left:620px; position:absolute;" seleccionable="false">
+                                    <p>
+gave                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:73px; top:570px; left:620px; position:absolute;" seleccionable="false">
+                                    <p>
+Friday                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:73px; top:630px; left:620px; position:absolute;" seleccionable="false">
+                                    <p>
+where                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:73px; top:690px; left:620px; position:absolute;" seleccionable="false">
+                                    <p>
+quicker                                    </p>
+                        </div>
+
+                    
+                    <div class="texto_KidsBox textoComponent" style="height:30px; width:73px; top:750px; left:620px; position:absolute;" seleccionable="false">
+                                    <p>
+know                                    </p>
+                        </div>
+
+
+                </div>
+            </div>
+        </div>
+ 
+</div>
+
+
+<script>if( typeof funcionalityActivity == 'function'){funcionalityActivity()};if( typeof isSimon == 'function'){ Simon.Main.init();}</script></noscript>
+
+<noscript data-type="activity" data-id="activity_633303e90b20377fa868be9770bc1173">
+<div>
+
+
+
+
+
+          <div class="container" style="height:820px; width:740px; position:relative; margin:0 auto;">
+            <div id="test_ba04c4b0-77a6-425f-ad34-0a86a616c6bc" class="testLC_KidsBox testLCComponent" style="height:820px;">
+                <div id="e5f6c34e9d3a817babc75d783d68163d_q8KKKV" class="itemTestLC_KidsBox itemTestLCComponent " style="height: 820px; width: 740px; top: 0px; left: 0px;" data-activity-type="T14-Crossword" data-type="T14-Crossword">
+                    <div class="marcoKidsBox " style="height: 777px;"></div>
+                    <div class="copyrightKidsBox "></div>
+                    <div class="tapaActivity" style="height: 645px;"></div>
+                    <div class="enviarComponent"><p>Save</p></div>
+                    <div class="disableActivity" style="height: 595px;"></div>
+                    <div class="solutionComponent"><p>
+
+
+
+See answers                    </p></div>
+
+                    	 	<div class="nextAnswer active"><p>See next answer</p></div>
+						  	<div class="allAnswers active"><p>See all answers</p></div>
+                    <div class="reiniciaComponent desactive"></div>
+                    <div class="comprobarComponent" intentos="2"><p>
+Check                    </p></div>
+                      <div class="nuevoIntentoComponent"><p>
+Try again                    </p></div>
+
+                        <div class="enunciado_KidsBox enunciadoComponent" style="height:40px; width:588px; top:20px; left:30px; position:absolute;">
+                                                           <p>
+<b>Complete the crossword puzzle.</b>                                    </p>
+                        </div>
+
+                        <div class="elementoExterno_v2 elementoExtComponent" style="height:365px; width:136px; top:157px; left:566px; position:absolute;">
+
+                                <img src="resources/activities/kb2_ab4_u6_rev_ex5_1b.jpg" nombre="imagen_EKgpSl;" style="height:365px; width:136px;"></div>
+
+                        <div class="feedback_KidsBox feedbackComponent act_positivo" style="display:none;position:absolute;">
+                                    <p>Well done!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_medio" style="display:none;position:absolute;">
+                                    <p>Try again!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_negativo" style="display:none; position:absolute;">
+                                    <p>Check the correct answers.</p>
+                                    <div class="closeButton"></div>
+                        </div>
+
+
+                                <span id="letra_QvYOFf" class="numPalabraComponent" style="left:108px; top:-19px; line-height:17px;width:34px;">
+                                    12                                </span>
+                                <input id="letra_QvYOFf_0" class="letraComponent vertical" maxlength="1" style="left:108px; top:0px;" data-posicionenpalabra="0" data-coordx="3" data-coordy="0" data-toppalabra="82px;" data-leftpalabra="217.1px;" data-letra="K" data-numero="12"><input id="letra_QvYOFf_1" class="letraComponent vertical" maxlength="1" style="left:108px; top:36px;" data-posicionenpalabra="1" data-coordx="3" data-coordy="1" data-toppalabra="82px;" data-leftpalabra="217.1px;" data-letra="N" data-numero="12"><input id="letra_QvYOFf_2" class="letraComponent vertical" maxlength="1" style="left:108px; top:72px;" data-posicionenpalabra="2" data-coordx="3" data-coordy="2" data-toppalabra="82px;" data-leftpalabra="217.1px;" data-letra="O" data-numero="12"><span id="letra_ce5vKt" class="numPalabraComponent" style="left:252px; top:53px; line-height:17px;width:34px;">
+                                    10                                </span>
+                                <input id="letra_ce5vKt_0" class="letraComponent vertical" maxlength="1" style="left:252px; top:72px;" data-posicionenpalabra="0" data-coordx="7" data-coordy="2" data-toppalabra="154px;" data-leftpalabra="362.1px;" data-letra="W" data-numero="10"><input id="letra_ce5vKt_1" class="letraComponent vertical" maxlength="1" style="left:252px; top:108px;" data-posicionenpalabra="1" data-coordx="7" data-coordy="3" data-toppalabra="154px;" data-leftpalabra="362.1px;" data-letra="H" data-numero="10"><input id="letra_ce5vKt_2" class="letraComponent vertical" maxlength="1" style="left:252px; top:144px;" data-posicionenpalabra="2" data-coordx="7" data-coordy="4" data-toppalabra="154px;" data-leftpalabra="362.1px;" data-letra="E" data-numero="10"><input id="letra_ce5vKt_3" class="letraComponent vertical" maxlength="1" style="left:252px; top:180px;" data-posicionenpalabra="3" data-coordx="7" data-coordy="5" data-toppalabra="154px;" data-leftpalabra="362.1px;" data-letra="R" data-numero="10"><input id="letra_ce5vKt_4" class="letraComponent vertical" maxlength="1" style="left:252px; top:216px;" data-posicionenpalabra="4" data-coordx="7" data-coordy="6" data-toppalabra="154px;" data-leftpalabra="362.1px;" data-letra="E" data-numero="10"><span id="letra_8UYBxP" class="numPalabraComponent" style="left:0px; top:341px; line-height:17px;width:34px;">
+                                    3                                </span>
+                                <input id="letra_8UYBxP_0" class="letraComponent vertical" maxlength="1" style="left:0px; top:360px;" data-posicionenpalabra="0" data-coordx="0" data-coordy="10" data-toppalabra="444px;" data-leftpalabra="107px;" data-letra="P" data-numero="3"><input id="letra_8UYBxP_1" class="letraComponent vertical" maxlength="1" style="left:0px; top:396px;" data-posicionenpalabra="1" data-coordx="0" data-coordy="11" data-toppalabra="444px;" data-leftpalabra="107px;" data-letra="L" data-numero="3"><input id="letra_8UYBxP_2" class="letraComponent vertical" maxlength="1" style="left:0px; top:432px;" data-posicionenpalabra="2" data-coordx="0" data-coordy="12" data-toppalabra="444px;" data-leftpalabra="107px;" data-letra="A" data-numero="3"><input id="letra_8UYBxP_3" class="letraComponent vertical" maxlength="1" style="left:0px; top:468px;" data-posicionenpalabra="3" data-coordx="0" data-coordy="13" data-toppalabra="444px;" data-leftpalabra="107px;" data-letra="N" data-numero="3"><input id="letra_8UYBxP_4" class="letraComponent vertical" maxlength="1" style="left:0px; top:504px;" data-posicionenpalabra="4" data-coordx="0" data-coordy="14" data-toppalabra="444px;" data-leftpalabra="107px;" data-letra="T" data-numero="3"><span id="letra_uWVjJX" class="numPalabraComponent" style="left:72px; top:269px; line-height:17px;width:34px;">
+                                    2                                </span>
+                                <input id="letra_uWVjJX_0" class="letraComponent vertical" maxlength="1" style="left:72px; top:288px;" data-posicionenpalabra="0" data-coordx="2" data-coordy="8" data-toppalabra="371px;" data-leftpalabra="180px;" data-letra="T" data-numero="2"><input id="letra_uWVjJX_1" class="letraComponent vertical" maxlength="1" style="left:72px; top:324px;" data-posicionenpalabra="1" data-coordx="2" data-coordy="9" data-toppalabra="371px;" data-leftpalabra="180px;" data-letra="I" data-numero="2"><input id="letra_uWVjJX_2" class="letraComponent vertical" maxlength="1" style="left:72px; top:360px;" data-posicionenpalabra="2" data-coordx="2" data-coordy="10" data-toppalabra="371px;" data-leftpalabra="180px;" data-letra="C" data-numero="2"><input id="letra_uWVjJX_3" class="letraComponent vertical" maxlength="1" style="left:72px; top:396px;" data-posicionenpalabra="3" data-coordx="2" data-coordy="11" data-toppalabra="371px;" data-leftpalabra="180px;" data-letra="K" data-numero="2"><input id="letra_uWVjJX_4" class="letraComponent vertical" maxlength="1" style="left:72px; top:432px;" data-posicionenpalabra="4" data-coordx="2" data-coordy="12" data-toppalabra="371px;" data-leftpalabra="180px;" data-letra="E" data-numero="2"><input id="letra_uWVjJX_5" class="letraComponent vertical" maxlength="1" style="left:72px; top:468px;" data-posicionenpalabra="5" data-coordx="2" data-coordy="13" data-toppalabra="371px;" data-leftpalabra="180px;" data-letra="T" data-numero="2"><span id="letra_BEcdhP" class="numPalabraComponent" style="left:144px; top:161px; line-height:17px;width:34px;">
+                                    5                                </span>
+                                <input id="letra_BEcdhP_0" class="letraComponent vertical" maxlength="1" style="left:144px; top:180px;" data-posicionenpalabra="0" data-coordx="4" data-coordy="5" data-toppalabra="262px;" data-leftpalabra="253px;" data-letra="B" data-numero="5"><input id="letra_BEcdhP_1" class="letraComponent vertical" maxlength="1" style="left:144px; top:216px;" data-posicionenpalabra="1" data-coordx="4" data-coordy="6" data-toppalabra="262px;" data-leftpalabra="253px;" data-letra="O" data-numero="5"><input id="letra_BEcdhP_2" class="letraComponent vertical" maxlength="1" style="left:144px; top:252px;" data-posicionenpalabra="2" data-coordx="4" data-coordy="7" data-toppalabra="262px;" data-leftpalabra="253px;" data-letra=" " data-numero="5"><input id="letra_BEcdhP_3" class="letraComponent vertical" maxlength="1" style="left:144px; top:288px;" data-posicionenpalabra="3" data-coordx="4" data-coordy="8" data-toppalabra="262px;" data-leftpalabra="253px;" data-letra="N" data-numero="5"><input id="letra_BEcdhP_4" class="letraComponent vertical" maxlength="1" style="left:144px; top:324px;" data-posicionenpalabra="4" data-coordx="4" data-coordy="9" data-toppalabra="262px;" data-leftpalabra="253px;" data-letra="C" data-numero="5"><input id="letra_BEcdhP_5" class="letraComponent vertical" maxlength="1" style="left:144px; top:360px;" data-posicionenpalabra="5" data-coordx="4" data-coordy="10" data-toppalabra="262px;" data-leftpalabra="253px;" data-letra="E" data-numero="5"><input id="letra_BEcdhP_6" class="letraComponent vertical" maxlength="1" style="left:144px; top:396px;" data-posicionenpalabra="6" data-coordx="4" data-coordy="11" data-toppalabra="262px;" data-leftpalabra="253px;" data-letra="D" data-numero="5"><span id="letra_xE4MeX" class="numPalabraComponent" style="left:216px; top:233px; line-height:17px;width:34px;">
+                                    7                                </span>
+                                <input id="letra_xE4MeX_0" class="letraComponent vertical" maxlength="1" style="left:216px; top:252px;" data-posicionenpalabra="0" data-coordx="6" data-coordy="7" data-toppalabra="335px;" data-leftpalabra="327px;" data-letra="C" data-numero="7"><input id="letra_xE4MeX_1" class="letraComponent vertical" maxlength="1" style="left:216px; top:288px;" data-posicionenpalabra="1" data-coordx="6" data-coordy="8" data-toppalabra="335px;" data-leftpalabra="327px;" data-letra="A" data-numero="7"><input id="letra_xE4MeX_2" class="letraComponent vertical" maxlength="1" style="left:216px; top:324px;" data-posicionenpalabra="2" data-coordx="6" data-coordy="9" data-toppalabra="335px;" data-leftpalabra="327px;" data-letra="V" data-numero="7"><span id="letra_Y2Klen" class="numPalabraComponent" style="left:288px; top:269px; line-height:17px;width:34px;">
+                                    4                                </span>
+                                <input id="letra_Y2Klen_0" class="letraComponent vertical" maxlength="1" style="left:288px; top:288px;" data-posicionenpalabra="0" data-coordx="8" data-coordy="8" data-toppalabra="371px;" data-leftpalabra="400px;" data-letra="Q" data-numero="4"><input id="letra_Y2Klen_1" class="letraComponent vertical" maxlength="1" style="left:288px; top:324px;" data-posicionenpalabra="1" data-coordx="8" data-coordy="9" data-toppalabra="371px;" data-leftpalabra="400px;" data-letra="U" data-numero="4"><input id="letra_Y2Klen_2" class="letraComponent vertical" maxlength="1" style="left:288px; top:360px;" data-posicionenpalabra="2" data-coordx="8" data-coordy="10" data-toppalabra="371px;" data-leftpalabra="400px;" data-letra="I" data-numero="4"><input id="letra_Y2Klen_3" class="letraComponent vertical" maxlength="1" style="left:288px; top:396px;" data-posicionenpalabra="3" data-coordx="8" data-coordy="11" data-toppalabra="371px;" data-leftpalabra="400px;" data-letra="C" data-numero="4"><input id="letra_Y2Klen_4" class="letraComponent vertical" maxlength="1" style="left:288px; top:432px;" data-posicionenpalabra="4" data-coordx="8" data-coordy="12" data-toppalabra="371px;" data-leftpalabra="400px;" data-letra="K" data-numero="4"><input id="letra_Y2Klen_5" class="letraComponent vertical" maxlength="1" style="left:288px; top:468px;" data-posicionenpalabra="5" data-coordx="8" data-coordy="13" data-toppalabra="371px;" data-leftpalabra="400px;" data-letra="L" data-numero="4"><input id="letra_Y2Klen_6" class="letraComponent vertical" maxlength="1" style="left:288px; top:504px;" data-posicionenpalabra="6" data-coordx="8" data-coordy="14" data-toppalabra="371px;" data-leftpalabra="400px;" data-letra="Y" data-numero="4"><span id="letra_uRifJG" class="numPalabraComponent" style="left:89px; top:108px; line-height:34px;width:17px;">
+                                    11                                </span>
+                                <input id="letra_uRifJG_0" class="letraComponent horizontal" maxlength="1" style="left:108px; top:108px;" data-posicionenpalabra="0" data-coordx="3" data-coordy="3" data-toppalabra="191px;" data-leftpalabra="217px;" data-letra=" " data-numero="11"><input id="letra_uRifJG_1" class="letraComponent horizontal" maxlength="1" style="left:144px; top:108px;" data-posicionenpalabra="1" data-coordx="4" data-coordy="3" data-toppalabra="191px;" data-leftpalabra="217px;" data-letra="E" data-numero="11"><input id="letra_uRifJG_2" class="letraComponent horizontal" maxlength="1" style="left:180px; top:108px;" data-posicionenpalabra="2" data-coordx="5" data-coordy="3" data-toppalabra="191px;" data-leftpalabra="217px;" data-letra="A" data-numero="11"><input id="letra_uRifJG_3" class="letraComponent horizontal" maxlength="1" style="left:216px; top:108px;" data-posicionenpalabra="3" data-coordx="6" data-coordy="3" data-toppalabra="191px;" data-leftpalabra="217px;" data-letra="T" data-numero="11"><input id="letra_uRifJG_4" class="letraComponent horizontal" maxlength="1" style="left:252px; top:108px;" data-posicionenpalabra="4" data-coordx="7" data-coordy="3" data-toppalabra="191px;" data-leftpalabra="217px;" data-letra="H" data-numero="11"><input id="letra_uRifJG_5" class="letraComponent horizontal" maxlength="1" style="left:288px; top:108px;" data-posicionenpalabra="5" data-coordx="8" data-coordy="3" data-toppalabra="191px;" data-leftpalabra="217px;" data-letra="E" data-numero="11"><input id="letra_uRifJG_6" class="letraComponent horizontal" maxlength="1" style="left:324px; top:108px;" data-posicionenpalabra="6" data-coordx="9" data-coordy="3" data-toppalabra="191px;" data-leftpalabra="217px;" data-letra="R" data-numero="11"><span id="letra_BqmHrT" class="numPalabraComponent" style="left:125px; top:180px; line-height:34px;width:17px;">
+                                    6                                </span>
+                                <input id="letra_BqmHrT_0" class="letraComponent horizontal" maxlength="1" style="left:144px; top:180px;" data-posicionenpalabra="0" data-coordx="4" data-coordy="5" data-toppalabra="263px;" data-leftpalabra="253px;" data-letra="B" data-numero="6"><input id="letra_BqmHrT_1" class="letraComponent horizontal" maxlength="1" style="left:180px; top:180px;" data-posicionenpalabra="1" data-coordx="5" data-coordy="5" data-toppalabra="263px;" data-leftpalabra="253px;" data-letra=" " data-numero="6"><input id="letra_BqmHrT_2" class="letraComponent horizontal" maxlength="1" style="left:216px; top:180px;" data-posicionenpalabra="2" data-coordx="6" data-coordy="5" data-toppalabra="263px;" data-leftpalabra="253px;" data-letra="A" data-numero="6"><input id="letra_BqmHrT_3" class="letraComponent horizontal" maxlength="1" style="left:252px; top:180px;" data-posicionenpalabra="3" data-coordx="7" data-coordy="5" data-toppalabra="263px;" data-leftpalabra="253px;" data-letra="R" data-numero="6"><input id="letra_BqmHrT_4" class="letraComponent horizontal" maxlength="1" style="left:288px; top:180px;" data-posicionenpalabra="4" data-coordx="8" data-coordy="5" data-toppalabra="263px;" data-leftpalabra="253px;" data-letra="S" data-numero="6"><span id="letra_WqCBNO" class="numPalabraComponent" style="left:125px; top:360px; line-height:34px;width:17px;">
+                                    9                                </span>
+                                <input id="letra_WqCBNO_0" class="letraComponent horizontal" maxlength="1" style="left:144px; top:360px;" data-posicionenpalabra="0" data-coordx="4" data-coordy="10" data-toppalabra="445px;" data-leftpalabra="254px;" data-letra="E" data-numero="9"><input id="letra_WqCBNO_1" class="letraComponent horizontal" maxlength="1" style="left:180px; top:360px;" data-posicionenpalabra="1" data-coordx="5" data-coordy="10" data-toppalabra="445px;" data-leftpalabra="254px;" data-letra="V" data-numero="9"><input id="letra_WqCBNO_2" class="letraComponent horizontal" maxlength="1" style="left:216px; top:360px;" data-posicionenpalabra="2" data-coordx="6" data-coordy="10" data-toppalabra="445px;" data-leftpalabra="254px;" data-letra=" " data-numero="9"><input id="letra_WqCBNO_3" class="letraComponent horizontal" maxlength="1" style="left:252px; top:360px;" data-posicionenpalabra="3" data-coordx="7" data-coordy="10" data-toppalabra="445px;" data-leftpalabra="254px;" data-letra="N" data-numero="9"><input id="letra_WqCBNO_4" class="letraComponent horizontal" maxlength="1" style="left:288px; top:360px;" data-posicionenpalabra="4" data-coordx="8" data-coordy="10" data-toppalabra="445px;" data-leftpalabra="254px;" data-letra="I" data-numero="9"><input id="letra_WqCBNO_5" class="letraComponent horizontal" maxlength="1" style="left:324px; top:360px;" data-posicionenpalabra="5" data-coordx="9" data-coordy="10" data-toppalabra="445px;" data-leftpalabra="254px;" data-letra="N" data-numero="9"><input id="letra_WqCBNO_6" class="letraComponent horizontal" maxlength="1" style="left:360px; top:360px;" data-posicionenpalabra="6" data-coordx="10" data-coordy="10" data-toppalabra="445px;" data-leftpalabra="254px;" data-letra="G" data-numero="9"><span id="letra_r8gQi6" class="numPalabraComponent" style="left:-19px; top:396px; line-height:34px;width:17px;">
+                                    8                                </span>
+                                <input id="letra_r8gQi6_0" class="letraComponent horizontal" maxlength="1" style="left:0px; top:396px;" data-posicionenpalabra="0" data-coordx="0" data-coordy="11" data-toppalabra="481px;" data-leftpalabra="107px;" data-letra="L" data-numero="8"><input id="letra_r8gQi6_1" class="letraComponent horizontal" maxlength="1" style="left:36px; top:396px;" data-posicionenpalabra="1" data-coordx="1" data-coordy="11" data-toppalabra="481px;" data-leftpalabra="107px;" data-letra=" " data-numero="8"><input id="letra_r8gQi6_2" class="letraComponent horizontal" maxlength="1" style="left:72px; top:396px;" data-posicionenpalabra="2" data-coordx="2" data-coordy="11" data-toppalabra="481px;" data-leftpalabra="107px;" data-letra="K" data-numero="8"><input id="letra_r8gQi6_3" class="letraComponent horizontal" maxlength="1" style="left:108px; top:396px;" data-posicionenpalabra="3" data-coordx="3" data-coordy="11" data-toppalabra="481px;" data-leftpalabra="107px;" data-letra="E" data-numero="8"><input id="letra_r8gQi6_4" class="letraComponent horizontal" maxlength="1" style="left:144px; top:396px;" data-posicionenpalabra="4" data-coordx="4" data-coordy="11" data-toppalabra="481px;" data-leftpalabra="107px;" data-letra="D" data-numero="8"><span id="letra_uKwjtc" class="numPalabraComponent" style="left:161px; top:468px; line-height:34px;width:17px;">
+                                    1                                </span>
+                                <input id="letra_uKwjtc_0" class="letraComponent horizontal example" maxlength="1" style="left:180px; top:468px;" data-posicionenpalabra="0" data-coordx="5" data-coordy="13" data-toppalabra="552px;" data-leftpalabra="290px;" data-letra="S" data-numero="1"><input id="letra_uKwjtc_1" class="letraComponent horizontal example" maxlength="1" style="left:216px; top:468px;" data-posicionenpalabra="1" data-coordx="6" data-coordy="13" data-toppalabra="552px;" data-leftpalabra="290px;" data-letra="A" data-numero="1"><input id="letra_uKwjtc_2" class="letraComponent horizontal example" maxlength="1" style="left:252px; top:468px;" data-posicionenpalabra="2" data-coordx="7" data-coordy="13" data-toppalabra="552px;" data-leftpalabra="290px;" data-letra="I" data-numero="1"><input id="letra_uKwjtc_3" class="letraComponent horizontal example" maxlength="1" style="left:288px; top:468px;" data-posicionenpalabra="3" data-coordx="8" data-coordy="13" data-toppalabra="552px;" data-leftpalabra="290px;" data-letra="L" data-numero="1"><input id="letra_uKwjtc_4" class="letraComponent horizontal example" maxlength="1" style="left:324px; top:468px;" data-posicionenpalabra="4" data-coordx="9" data-coordy="13" data-toppalabra="552px;" data-leftpalabra="290px;" data-letra="E" data-numero="1"><input id="letra_uKwjtc_5" class="letraComponent horizontal example" maxlength="1" style="left:360px; top:468px;" data-posicionenpalabra="5" data-coordx="10" data-coordy="13" data-toppalabra="552px;" data-leftpalabra="290px;" data-letra="D" data-numero="1"><div class="texto_KidsBox textoComponent" style="height:288px; width:81px; top:200px; left:593px; position:absolute;" seleccionable="false">
+                                    <p>
+ticket plant quickly bounced                                     </p>
+                                    <p>
+bears cave liked evening where weather know                                     </p>
+                        </div>
+
+
+                                <span id="letra_HoXt1y" class="numPalabraComponent" style="left:89px; top:108px; line-height:34px;width:17px;">
+                                                                    </span>
+                                <input id="letra_HoXt1y_0" class="letraComponent horizontal example" maxlength="1" style="left:108px; top:108px;" data-posicionenpalabra="0" data-coordx="3" data-coordy="3" data-toppalabra="191px;" data-leftpalabra="216px;" data-letra="W" data-numero=""><span id="letra_4PeIFu" class="numPalabraComponent" style="left:161px; top:180px; line-height:34px;width:17px;">
+                                                                    </span>
+                                <input id="letra_4PeIFu_0" class="letraComponent horizontal example" maxlength="1" style="left:180px; top:180px;" data-posicionenpalabra="0" data-coordx="5" data-coordy="5" data-toppalabra="262px;" data-leftpalabra="288px;" data-letra="E" data-numero=""><span id="letra_Lgj23n" class="numPalabraComponent" style="left:125px; top:252px; line-height:34px;width:17px;">
+                                                                    </span>
+                                <input id="letra_Lgj23n_0" class="letraComponent horizontal example" maxlength="1" style="left:144px; top:252px;" data-posicionenpalabra="0" data-coordx="4" data-coordy="7" data-toppalabra="335px;" data-leftpalabra="251px;" data-letra="U" data-numero=""><span id="letra_FGK1sk" class="numPalabraComponent" style="left:197px; top:360px; line-height:34px;width:17px;">
+                                                                    </span>
+                                <input id="letra_FGK1sk_0" class="letraComponent horizontal example" maxlength="1" style="left:216px; top:360px;" data-posicionenpalabra="0" data-coordx="6" data-coordy="10" data-toppalabra="445px;" data-leftpalabra="327px;" data-letra="E" data-numero=""><span id="letra_GuN3bX" class="numPalabraComponent" style="left:17px; top:396px; line-height:34px;width:17px;">
+                                                                    </span>
+                                <input id="letra_GuN3bX_0" class="letraComponent horizontal example" maxlength="1" style="left:36px; top:396px;" data-posicionenpalabra="0" data-coordx="1" data-coordy="11" data-toppalabra="481px;" data-leftpalabra="143px;" data-letra="I" data-numero=""><span id="letra_F5tPmr" class="numPalabraComponent" style="left:-19px; top:468px; line-height:34px;width:17px;">
+                                                                    </span>
+                                <input id="letra_F5tPmr_0" class="letraComponent horizontal example" maxlength="1" style="left:0px; top:468px;" data-posicionenpalabra="0" data-coordx="0" data-coordy="13" data-toppalabra="552px;" data-leftpalabra="106px;" data-letra="N" data-numero=""></div>
+            </div>
+        </div>
+ 
+</div>
+
+
+<script>if( typeof funcionalityActivity == 'function'){funcionalityActivity()};if( typeof isSimon == 'function'){ Simon.Main.init();}</script></noscript>
+
+<noscript data-type="activity" data-id="activity_088efcd7e358054ed64b0381aaa9fef3">
+<div>
+
+
+
+
+
+          <div class="container" style="height:750px; width:740px; position:relative; margin:0 auto;">
+            <div id="test_6020817d-d18a-45f2-a140-2039332a4cd8" class="testLC_KidsBox testLCComponent" style="height:750px;">
+                <div id="e5f6c34e9d3a817babc75d783d68163d_XPvFY1" class="itemTestLC_KidsBox itemTestLCComponent " style="height: 750px; width: 740px; top: 0px; left: 0px;" data-activity-type="T6-TextEntryGapfill" data-type="T6-TextEntryGapfill">
+                    <div class="marcoKidsBox " style="height: 707px;"></div>
+                    <div class="copyrightKidsBox "></div>
+                    <div class="tapaActivity" style="height: 575px;"></div>
+                    <div class="enviarComponent"><p>Save</p></div>
+                    <div class="disableActivity" style="height: 525px;"></div>
+                    <div class="solutionComponent"><p>
+
+
+
+See answers                    </p></div>
+
+                    	 	<div class="nextAnswer active"><p>See next answer</p></div>
+						  	<div class="allAnswers active"><p>See all answers</p></div>
+                    <div class="reiniciaComponent desactive"></div>
+                    <div class="comprobarComponent" intentos="2"><p>
+Check                    </p></div>
+                      <div class="nuevoIntentoComponent"><p>
+Try again                    </p></div>
+
+                        <div class="enunciado_KidsBox enunciadoComponent" style="height:46px; width:494.8px; top:20px; left:30px; position:absolute;">
+                                                           <p>
+<b>Look and write.</b>                                    </p>
+                        </div>
+
+                        <div class="elementoExterno_v2 elementoExtComponent" style="height:509px; width:731px; top:53px; left:6px; position:absolute;">
+
+                                <img src="resources/activities/kb2_ab4_u6_rev_ex5_2.jpg" nombre="imagen_wIHd1M;" style="height:509px; width:731px;"></div>
+
+                        <div class="feedback_KidsBox feedbackComponent act_positivo" style="display:none;position:absolute;">
+                                    <p>Well done!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_medio" style="display:none;position:absolute;">
+                                    <p>Try again!</p>
+                                    <div class="closeButton"></div>
+                        </div>
+                        <div class="feedback_KidsBox feedbackComponent act_negativo" style="display:none; position:absolute;">
+                                    <p>Check the correct answers.</p>
+                                    <div class="closeButton"></div>
+                        </div>
+
+                    <div class="textoEditable" style="height:22px; width:30px; top:210px; left:469px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:30px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="s|||S" id="oWKpP1" data-sequence="21469" maxlength="1"><div class="elementOn" style="left:7px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:30px; top:210px; left:513px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:30px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="a|||A" id="Vutvfd" data-sequence="21513" maxlength="1"><div class="elementOn" style="left:7px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:30px; top:210px; left:555px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:30px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="v|||V" id="wexRNi" data-sequence="21555" maxlength="1"><div class="elementOn" style="left:7px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:30px; top:210px; left:597px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:30px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="e|||E" id="pv2ntQ" data-sequence="21597" maxlength="1"><div class="elementOn" style="left:7px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:30px; top:280px; left:489px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:30px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="t|||T" id="BbDPJT" data-sequence="28489" maxlength="1"><div class="elementOn" style="left:7px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:30px; top:280px; left:533px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:30px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="h|||H" id="T1F274" data-sequence="28533" maxlength="1"><div class="elementOn" style="left:7px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:30px; top:280px; left:576px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:30px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="e|||E" id="kitTPe" data-sequence="28576" maxlength="1"><div class="elementOn" style="left:7px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:30px; top:355px; left:440px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:30px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="w|||W" id="FCdRNf" data-sequence="35940" maxlength="1"><div class="elementOn" style="left:7px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:30px; top:355px; left:485px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:30px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="o|||O" id="2FWvWF" data-sequence="35985" maxlength="1"><div class="elementOn" style="left:7px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:28px; top:355px; left:531px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:28px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="r|||R" id="qxcxBU" data-sequence="36031" maxlength="1"><div class="elementOn" style="left:6px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:30px; top:355px; left:576px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:30px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="l|||L" id="BLimgu" data-sequence="36076" maxlength="1"><div class="elementOn" style="left:7px;"></div>
+                      </div>
+
+
+                    <div class="textoEditable" style="height:22px; width:30px; top:355px; left:623px; position:absolute; resize:none;">
+                    <input class="textoEditableConFondo_KidsBox textoEditableComponent" style="height:22px; width:30px; resize:none;" seleccionable="" difmayusc="true" ignorarespacios="false" enviarrespuesta="false" multilinea="false" tintartexto="true" type="text" soltext="d|||D" id="judOkS" data-sequence="36123" maxlength="1"><div class="elementOn" style="left:7px;"></div>
+                      </div>
+
+
+
+                </div>
+            </div>
+        </div>
+ 
+</div>
+
+
+<script>if( typeof funcionalityActivity == 'function'){funcionalityActivity()};if( typeof isSimon == 'function'){ Simon.Main.init();}</script></noscript>
+
+
+
+
+                  <script src="commoncontents/ntxtmp/js/libs/jquery-2.1.1.min.js"></script><script src="trackingConfig.js"></script><script src="commoncontents/kidsBox/js/libs/mediaelement/mediaelement-and-player.js"></script><script src="commoncontents/kidsBox/js/netex/htmlActivity_min.js"></script><script src="trackingConfig.js"></script><script src="commoncontents/ntxtmp/js/libs/pointerEvents.js"></script><script src="commoncontents/ntxtmp/js/netex/ntxtmp_min.js"></script><script src="commoncontents/ntxtmp/js/netex/model/dbModel.js"></script><style>
+                .Wirisformula:not([width]) {
+                    vertical-align: middle !important;
+                    margin-bottom: -8px !important;
+                }
+            </style><style>
+                .mathquill_image {
+                    vertical-align: middle !important;
+                    margin-top: -3px !important;
+                }
+            </style></body></html>
